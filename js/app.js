@@ -55,6 +55,7 @@
   const STAT_ICONS = new Set(["HP", "ATK", "DEF", "SPD", "CRIT Rate", "CRIT DMG", "Break Effect", "Effect Hit Rate", "Effect RES", "Energy Regen Rate", "Outgoing Healing", ...K.ELEMENTS.map(e => e + " DMG")]);
   const statIcon = s => { const q = s.replace(/%$/, ""); return STAT_ICONS.has(q) ? img("stat/" + q.replace(/ /g, "-"), "i-stat") : `<span class="i-stat"></span>`; };
   const charId = c => c.key.replace("e", "");
+  const hasEnhanced = c => !!K.charByKey[charId(c) + "e"];
   const charLabel = c => c.name + (c.version === "Enhanced" ? " (Enhanced)" : "");
   const pick = (id, label, pic, title, sub, cls = "") => `<button type="button" class="pick ${cls}" id="${id}" data-pick="${id}" aria-haspopup="dialog" aria-label="${esc(label)}: ${esc(title)}. Change">${pic}<span class="pick-t"><b>${esc(title)}</b><span>${esc(sub)}</span></span><span class="pick-c">Change</span></button>`;
   const opt = (v, t, sel, dis) => `<option value="${esc(v)}"${sel ? " selected" : ""}${dis ? " disabled" : ""}>${esc(t)}</option>`;
@@ -63,7 +64,8 @@
     const c = K.charByKey[b.char];
     $("character").innerHTML = `<h2>Character</h2>
       <div class="hero">${img("charbig/" + charId(c), "i-big", charLabel(c))}</div>
-      ${pick("pick-char", "Character", img("char/" + charId(c), "i-tile"), charLabel(c), c.rarity + "-star")}
+      ${pick("pick-char", "Character", img("char/" + charId(c), "i-tile"), c.name, c.rarity + "-star")}
+      ${hasEnhanced(c) ? `<div class="seg" role="group" aria-label="Character version"><button type="button" id="ver-s" data-ver="" aria-pressed="${c.version !== "Enhanced"}">Original</button><button type="button" id="ver-e" data-ver="e" aria-pressed="${c.version === "Enhanced"}">Enhanced</button></div>` : ""}
       <div class="facts"><span class="tag ${c.element}">${img("element/" + c.element, "i-stat")}${c.element}</span><span class="tag">${img("path/" + c.path, "i-stat")}${esc(c.path)}</span><span>${c.energy ? "Energy " + c.energy : "No Energy"}</span></div>
       <div class="four">${[["HP", c.hp], ["ATK", c.atk], ["DEF", c.def], ["SPD", c.spd]].map(([s, v]) => `<div><b>${Math.floor(v)}</b><span>Base ${s}</span></div>`).join("")}</div>
       <p class="small"><span class="muted">Small traces, included:</span> ${Object.entries(c.traces).map(([s, v]) => esc(s) + " +" + (K.FLAT.has(s) ? v : +(v * 100).toFixed(1) + "%")).join(", ")}</p>
@@ -170,8 +172,8 @@
   // ---- picture picker
   let pk = "";
   const PICK = {
-    "pick-char": { title: "Choose a character", none: false, cur: () => b.char, set: v => { b.char = v; },
-      items: () => D.chars.map(c => ({ v: c.key, t: charLabel(c), pic: "char/" + charId(c), path: c.path, el: c.element, r: c.rarity, sub: c.element + ", " + c.path })).sort((x, y) => x.t.localeCompare(y.t)) },
+    "pick-char": { title: "Choose a character", none: false, cur: () => charId(K.charByKey[b.char]), set: v => { if (v !== charId(K.charByKey[b.char])) b.char = v; },
+      items: () => D.chars.filter(c => c.version !== "Enhanced").map(c => ({ v: c.key, t: c.name, pic: "char/" + charId(c), path: c.path, el: c.element, r: c.rarity, sub: c.element + ", " + c.path + (hasEnhanced(c) ? ", can be Enhanced" : "") })).sort((x, y) => x.t.localeCompare(y.t)) },
     "pick-lc": { title: "Choose a Light Cone", none: true, cur: () => b.lc.id, set: v => { b.lc.id = v; },
       items: () => D.cones.map(l => ({ v: l.id, t: l.name, pic: "lc/" + l.id, path: l.path, r: l.rarity, sub: l.rarity + "-star, " + l.path })) },
     "pick-cav-a": { title: "Choose a cavern set", none: true, cur: () => b.cav.a, set: v => { b.cav.a = v; }, items: () => sets(D.cavern, b.cav.mode === "22" ? b.cav.b : "") },
@@ -235,6 +237,7 @@
     if (d.pick) return openPicker(d.pick);
     if (d.choose !== undefined) { choose(d.choose); $("picker").close(); }
     else if (t.id === "pclose") return $("picker").close();
+    else if (d.ver !== undefined) b.char = charId(K.charByKey[b.char]) + d.ver;
     else if (d.mode) b.cav.mode = d.mode;
     else if (d.view) { view = d.view; return quick(); }
     else if (d.roll) { const [i, k, dir] = d.roll.split("-"), s = b.pieces[+i].subs[+k]; s.n += dir === "u" ? 1 : -1; K.tidy(b.pieces[+i], +i); }
