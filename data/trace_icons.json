@@ -1,0 +1,524 @@
+{
+ "1001": [
+  "1001_skilltree1",
+  "1001_skilltree2",
+  "1001_skilltree3"
+ ],
+ "1002": [
+  "1002_skilltree1",
+  "1002_skilltree2",
+  "1002_skilltree3"
+ ],
+ "1003": [
+  "1003_skilltree1",
+  "1003_skilltree2",
+  "1003_skilltree3"
+ ],
+ "1004": [
+  "1004_skilltree1",
+  "1004_skilltree2",
+  "1004_skilltree3"
+ ],
+ "1004e": [
+  "11004_skilltree1",
+  "11004_skilltree2",
+  "11004_skilltree3"
+ ],
+ "1005": [
+  "1005_skilltree1",
+  "1005_skilltree2",
+  "1005_skilltree3"
+ ],
+ "1005e": [
+  "11005_skilltree1",
+  "11005_skilltree2",
+  "11005_skilltree3"
+ ],
+ "1006": [
+  "1006_skilltree1",
+  "1006_skilltree2",
+  "1006_skilltree3"
+ ],
+ "1006e": [
+  "11006_skilltree1",
+  "11006_skilltree2",
+  "11006_skilltree3"
+ ],
+ "1008": [
+  "1008_skilltree1",
+  "1008_skilltree2",
+  "1008_skilltree3"
+ ],
+ "1009": [
+  "1009_skilltree1",
+  "1009_skilltree2",
+  "1009_skilltree3"
+ ],
+ "1013": [
+  "1013_skilltree1",
+  "1013_skilltree2",
+  "1013_skilltree3"
+ ],
+ "1014": [
+  "1014_skilltree1",
+  "1014_skilltree2",
+  "1014_skilltree3"
+ ],
+ "1015": [
+  "1015_skilltree1",
+  "1015_skilltree2",
+  "1015_skilltree3"
+ ],
+ "1101": [
+  "1101_skilltree1",
+  "1101_skilltree2",
+  "1101_skilltree3"
+ ],
+ "1102": [
+  "1102_skilltree1",
+  "1102_skilltree2",
+  "1102_skilltree3"
+ ],
+ "1102e": [
+  "11102_skilltree1",
+  "11102_skilltree2",
+  "11102_skilltree3"
+ ],
+ "1103": [
+  "1103_skilltree1",
+  "1103_skilltree2",
+  "1103_skilltree3"
+ ],
+ "1104": [
+  "1104_skilltree1",
+  "1104_skilltree2",
+  "1104_skilltree3"
+ ],
+ "1105": [
+  "1105_skilltree1",
+  "1105_skilltree2",
+  "1105_skilltree3"
+ ],
+ "1106": [
+  "1106_skilltree1",
+  "1106_skilltree2",
+  "1106_skilltree3"
+ ],
+ "1107": [
+  "1107_skilltree1",
+  "1107_skilltree2",
+  "1107_skilltree3"
+ ],
+ "1108": [
+  "1108_skilltree1",
+  "1108_skilltree2",
+  "1108_skilltree3"
+ ],
+ "1109": [
+  "1109_skilltree1",
+  "1109_skilltree2",
+  "1109_skilltree3"
+ ],
+ "1110": [
+  "1110_skilltree1",
+  "1110_skilltree2",
+  "1110_skilltree3"
+ ],
+ "1111": [
+  "1111_skilltree1",
+  "1111_skilltree2",
+  "1111_skilltree3"
+ ],
+ "1112": [
+  "1112_skilltree1",
+  "1112_skilltree2",
+  "1112_skilltree3"
+ ],
+ "1201": [
+  "1201_skilltree1",
+  "1201_skilltree2",
+  "1201_skilltree3"
+ ],
+ "1202": [
+  "1202_skilltree1",
+  "1202_skilltree2",
+  "1202_skilltree3"
+ ],
+ "1203": [
+  "1203_skilltree1",
+  "1203_skilltree2",
+  "1203_skilltree3"
+ ],
+ "1204": [
+  "1204_skilltree1",
+  "1204_skilltree2",
+  "1204_skilltree3"
+ ],
+ "1205": [
+  "1205_skilltree1",
+  "1205_skilltree2",
+  "1205_skilltree3"
+ ],
+ "1205e": [
+  "11205_skilltree1",
+  "11205_skilltree2",
+  "11205_skilltree3"
+ ],
+ "1206": [
+  "1206_skilltree1",
+  "1206_skilltree2",
+  "1206_skilltree3"
+ ],
+ "1207": [
+  "1207_skilltree1",
+  "1207_skilltree2",
+  "1207_skilltree3"
+ ],
+ "1208": [
+  "1208_skilltree1",
+  "1208_skilltree2",
+  "1208_skilltree3"
+ ],
+ "1209": [
+  "1209_skilltree1",
+  "1209_skilltree2",
+  "1209_skilltree3"
+ ],
+ "1210": [
+  "1210_skilltree1",
+  "1210_skilltree2",
+  "1210_skilltree3"
+ ],
+ "1211": [
+  "1211_skilltree1",
+  "1211_skilltree2",
+  "1211_skilltree3"
+ ],
+ "1212": [
+  "1212_skilltree1",
+  "1212_skilltree2",
+  "1212_skilltree3"
+ ],
+ "1212e": [
+  "11212_skilltree1",
+  "11212_skilltree2",
+  "11212_skilltree3"
+ ],
+ "1213": [
+  "1213_skilltree1",
+  "1213_skilltree2",
+  "1213_skilltree3"
+ ],
+ "1214": [
+  "1214_skilltree1",
+  "1214_skilltree2",
+  "1214_skilltree3"
+ ],
+ "1215": [
+  "1215_skilltree1",
+  "1215_skilltree2",
+  "1215_skilltree3"
+ ],
+ "1217": [
+  "1217_skilltree1",
+  "1217_skilltree2",
+  "1217_skilltree3"
+ ],
+ "1217e": [
+  "11217_skilltree1",
+  "11217_skilltree2",
+  "11217_skilltree3"
+ ],
+ "1218": [
+  "1218_skilltree1",
+  "1218_skilltree2",
+  "1218_skilltree3"
+ ],
+ "1220": [
+  "1220_skilltree1",
+  "1220_skilltree2",
+  "1220_skilltree3"
+ ],
+ "1221": [
+  "1221_skilltree1",
+  "1221_skilltree2",
+  "1221_skilltree3"
+ ],
+ "1222": [
+  "1222_skilltree1",
+  "1222_skilltree2",
+  "1222_skilltree3"
+ ],
+ "1223": [
+  "1223_skilltree1",
+  "1223_skilltree2",
+  "1223_skilltree3"
+ ],
+ "1224": [
+  "1224_skilltree1",
+  "1224_skilltree2",
+  "1224_skilltree3"
+ ],
+ "1225": [
+  "1225_skilltree1",
+  "1225_skilltree2",
+  "1225_skilltree3"
+ ],
+ "1301": [
+  "1301_skilltree1",
+  "1301_skilltree2",
+  "1301_skilltree3"
+ ],
+ "1302": [
+  "1302_skilltree1",
+  "1302_skilltree2",
+  "1302_skilltree3"
+ ],
+ "1303": [
+  "1303_skilltree1",
+  "1303_skilltree2",
+  "1303_skilltree3"
+ ],
+ "1304": [
+  "1304_skilltree1",
+  "1304_skilltree2",
+  "1304_skilltree3"
+ ],
+ "1305": [
+  "1305_skilltree1",
+  "1305_skilltree2",
+  "1305_skilltree3"
+ ],
+ "1306": [
+  "1306_skilltree1",
+  "1306_skilltree2",
+  "1306_skilltree3"
+ ],
+ "1306e": [
+  "11306_skilltree1",
+  "11306_skilltree2",
+  "11306_skilltree3"
+ ],
+ "1307": [
+  "1307_skilltree1",
+  "1307_skilltree2",
+  "1307_skilltree3"
+ ],
+ "1307e": [
+  "11307_skilltree1",
+  "11307_skilltree2",
+  "11307_skilltree3"
+ ],
+ "1308": [
+  "1308_skilltree1",
+  "1308_skilltree2",
+  "1308_skilltree3"
+ ],
+ "1309": [
+  "1309_skilltree1",
+  "1309_skilltree2",
+  "1309_skilltree3"
+ ],
+ "1310": [
+  "1310_skilltree1",
+  "1310_skilltree2",
+  "1310_skilltree3"
+ ],
+ "1310e": [
+  "11310_skilltree1",
+  "11310_skilltree2",
+  "11310_skilltree3"
+ ],
+ "1312": [
+  "1312_skilltree1",
+  "1312_skilltree2",
+  "1312_skilltree3"
+ ],
+ "1313": [
+  "1313_skilltree1",
+  "1313_skilltree2",
+  "1313_skilltree3"
+ ],
+ "1314": [
+  "1314_skilltree1",
+  "1314_skilltree2",
+  "1314_skilltree3"
+ ],
+ "1315": [
+  "1315_skilltree1",
+  "1315_skilltree2",
+  "1315_skilltree3"
+ ],
+ "1317": [
+  "1317_skilltree1",
+  "1317_skilltree2",
+  "1317_skilltree3"
+ ],
+ "1321": [
+  "1321_skilltree1",
+  "1321_skilltree2",
+  "1321_skilltree3"
+ ],
+ "1401": [
+  "1401_skilltree1",
+  "1401_skilltree2",
+  "1401_skilltree3"
+ ],
+ "1402": [
+  "1402_skilltree1",
+  "1402_skilltree2",
+  "1402_skilltree3"
+ ],
+ "1403": [
+  "1403_skilltree1",
+  "1403_skilltree2",
+  "1403_skilltree3"
+ ],
+ "1404": [
+  "1404_skilltree1",
+  "1404_skilltree2",
+  "1404_skilltree3"
+ ],
+ "1405": [
+  "1405_skilltree1",
+  "1405_skilltree2",
+  "1405_skilltree3"
+ ],
+ "1406": [
+  "1406_skilltree1",
+  "1406_skilltree2",
+  "1406_skilltree3"
+ ],
+ "1407": [
+  "1407_skilltree1",
+  "1407_skilltree2",
+  "1407_skilltree3"
+ ],
+ "1408": [
+  "1408_skilltree1",
+  "1408_skilltree2",
+  "1408_skilltree3"
+ ],
+ "1409": [
+  "1409_skilltree1",
+  "1409_skilltree2",
+  "1409_skilltree3"
+ ],
+ "1410": [
+  "1410_skilltree1",
+  "1410_skilltree2",
+  "1410_skilltree3"
+ ],
+ "1412": [
+  "1412_skilltree1",
+  "1412_skilltree2",
+  "1412_skilltree3"
+ ],
+ "1413": [
+  "1413_skilltree1",
+  "1413_skilltree2",
+  "1413_skilltree3"
+ ],
+ "1414": [
+  "1414_skilltree1",
+  "1414_skilltree2",
+  "1414_skilltree3"
+ ],
+ "1415": [
+  "1415_skilltree1",
+  "1415_skilltree2",
+  "1415_skilltree3"
+ ],
+ "1501": [
+  "1501_skilltree1",
+  "1501_skilltree2",
+  "1501_skilltree3"
+ ],
+ "1502": [
+  "1502_skilltree1",
+  "1502_skilltree2",
+  "1502_skilltree3"
+ ],
+ "1503": [
+  "1503_skilltree1",
+  "1503_skilltree2",
+  "1503_skilltree3"
+ ],
+ "1504": [
+  "1504_skilltree1",
+  "1504_skilltree2",
+  "1504_skilltree3"
+ ],
+ "1505": [
+  "1505_skilltree1",
+  "1505_skilltree2",
+  "1505_skilltree3"
+ ],
+ "1506": [
+  "1506_skilltree1",
+  "1506_skilltree2",
+  "1506_skilltree3"
+ ],
+ "1507": [
+  "1507_skilltree1",
+  "1507_skilltree2",
+  "1507_skilltree3"
+ ],
+ "1508": [
+  "1508_skilltree1",
+  "1508_skilltree2",
+  "1508_skilltree3"
+ ],
+ "1509": [
+  "1509_skilltree1",
+  "1509_skilltree2",
+  "1509_skilltree3"
+ ],
+ "1510": [
+  "1510_skilltree1",
+  "1510_skilltree2",
+  "1510_skilltree3"
+ ],
+ "1511": [
+  "1511_skilltree1",
+  "1511_skilltree2",
+  "1511_skilltree3",
+  "1511_aeon"
+ ],
+ "1512": [
+  "1512_skilltree1",
+  "1512_skilltree2",
+  "1512_skilltree3"
+ ],
+ "1513": [
+  "1513_skilltree1",
+  "1513_skilltree2",
+  "1513_skilltree3"
+ ],
+ "8001": [
+  "8001_skilltree1",
+  "8001_skilltree2",
+  "8001_skilltree3"
+ ],
+ "8003": [
+  "8003_skilltree1",
+  "8003_skilltree2",
+  "8003_skilltree3"
+ ],
+ "8005": [
+  "8005_skilltree1",
+  "8005_skilltree2",
+  "8005_skilltree3"
+ ],
+ "8007": [
+  "8007_skilltree1",
+  "8007_skilltree2",
+  "8007_skilltree3",
+  "8007_basic_atk2"
+ ],
+ "8009": [
+  "8009_skilltree1",
+  "8009_skilltree2",
+  "8009_skilltree3"
+ ]
+}

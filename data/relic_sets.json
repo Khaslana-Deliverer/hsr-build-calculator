@@ -1,0 +1,782 @@
+{
+ "cavern": [
+  {
+   "id": "101",
+   "name": "Passerby of Wandering Cloud",
+   "two": "Increases Outgoing Healing by 10%.",
+   "four": "At the start of the battle, immediately regenerates 1 Skill Point.",
+   "stat2": "Outgoing Healing +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Passerby's Rejuvenated Wooden Hairstick",
+    "HAND": "Passerby's Roaming Dragon Bracer",
+    "BODY": "Passerby's Ragged Embroidered Coat",
+    "FOOT": "Passerby's Stygian Hiking Boots"
+   }
+  },
+  {
+   "id": "102",
+   "name": "Musketeer of Wild Wheat",
+   "two": "Increases ATK by 12%.",
+   "four": "The wearer's SPD increases by 6% and DMG dealt by Basic ATK increases by 10%.",
+   "stat2": "ATK% +12%",
+   "stat4": "SPD% +6%",
+   "pieces": {
+    "HEAD": "Musketeer's Wild Wheat Felt Hat",
+    "HAND": "Musketeer's Coarse Leather Gloves",
+    "BODY": "Musketeer's Wind-Hunting Shawl",
+    "FOOT": "Musketeer's Rivets Riding Boots"
+   }
+  },
+  {
+   "id": "103",
+   "name": "Knight of Purity Palace",
+   "two": "Increases DEF by 15%.",
+   "four": "Increases the max DMG that can be absorbed by the Shield created by the wearer by 20%.",
+   "stat2": "DEF% +15%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Knight's Forgiving Casque",
+    "HAND": "Knight's Silent Oath Ring",
+    "BODY": "Knight's Solemn Breastplate",
+    "FOOT": "Knight's Iron Boots of Order"
+   }
+  },
+  {
+   "id": "104",
+   "name": "Hunter of Glacial Forest",
+   "two": "Increases Ice DMG by 10%.",
+   "four": "After the wearer uses their Ultimate, their CRIT DMG increases by 25% for 2 turn(s).",
+   "stat2": "Ice DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Hunter's Artaius Hood",
+    "HAND": "Hunter's Lizard Gloves",
+    "BODY": "Hunter's Ice Dragon Cloak",
+    "FOOT": "Hunter's Soft Elkskin Boots"
+   }
+  },
+  {
+   "id": "105",
+   "name": "Champion of Streetwise Boxing",
+   "two": "Increases Physical DMG by 10%.",
+   "four": "After the wearer attacks or is hit, their ATK increases by 5% for the rest of the battle. This effect can stack up to 5 time(s).",
+   "stat2": "Physical DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Champion's Headgear",
+    "HAND": "Champion's Heavy Gloves",
+    "BODY": "Champion's Chest Guard",
+    "FOOT": "Champion's Fleetfoot Boots"
+   }
+  },
+  {
+   "id": "106",
+   "name": "Guard of Wuthering Snow",
+   "two": "Reduces DMG taken by 8%.",
+   "four": "At the beginning of the turn, if the wearer's HP percentage is equal to or less than 50%, restores HP equal to 8% of their Max HP and regenerates 5 Energy.",
+   "stat2": "",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Guard's Cast Iron Helmet",
+    "HAND": "Guard's Shining Gauntlets",
+    "BODY": "Guard's Uniform of Old",
+    "FOOT": "Guard's Silver Greaves"
+   }
+  },
+  {
+   "id": "107",
+   "name": "Firesmith of Lava-Forging",
+   "two": "Increases Fire DMG by 10%.",
+   "four": "Increases DMG by the wearer's Skill by 12%. After unleashing Ultimate, increases the wearer's Fire DMG by 12% for the next attack.",
+   "stat2": "Fire DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Firesmith's Obsidian Goggles",
+    "HAND": "Firesmith's Ring of Flame-Mastery",
+    "BODY": "Firesmith's Fireproof Apron",
+    "FOOT": "Firesmith's Alloy Leg"
+   }
+  },
+  {
+   "id": "108",
+   "name": "Genius of Brilliant Stars",
+   "two": "Increases Quantum DMG by 10%.",
+   "four": "When the wearer deals DMG to the target enemy, ignores 10% DEF. If the target enemy has Quantum Weakness, the wearer additionally ignores 10% DEF.",
+   "stat2": "Quantum DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Genius's Ultraremote Sensing Visor",
+    "HAND": "Genius's Frequency Catcher",
+    "BODY": "Genius's Metafield Suit",
+    "FOOT": "Genius's Gravity Walker"
+   }
+  },
+  {
+   "id": "109",
+   "name": "Band of Sizzling Thunder",
+   "two": "Increases Lightning DMG by 10%.",
+   "four": "When the wearer uses their Skill, increases the wearer's ATK by 20% for 1 turn(s).",
+   "stat2": "Lightning DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Band's Polarized Sunglasses",
+    "HAND": "Band's Touring Bracelet",
+    "BODY": "Band's Leather Jacket With Studs",
+    "FOOT": "Band's Ankle Boots With Rivets"
+   }
+  },
+  {
+   "id": "110",
+   "name": "Eagle of Twilight Line",
+   "two": "Increases Wind DMG by 10%.",
+   "four": "After the wearer uses their Ultimate, their action is Advanced Forward by 25%.",
+   "stat2": "Wind DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Eagle's Beaked Helmet",
+    "HAND": "Eagle's Soaring Ring",
+    "BODY": "Eagle's Winged Suit Harness",
+    "FOOT": "Eagle's Quilted Puttees"
+   }
+  },
+  {
+   "id": "111",
+   "name": "Thief of Shooting Meteor",
+   "two": "Increases Break Effect by 16%.",
+   "four": "Increases the wearer's Break Effect by 16%. After the wearer inflicts Weakness Break on an enemy, regenerates 3 Energy.",
+   "stat2": "Break Effect +16%",
+   "stat4": "Break Effect +16%",
+   "pieces": {
+    "HEAD": "Thief's Myriad-Faced Mask",
+    "HAND": "Thief's Gloves With Prints",
+    "BODY": "Thief's Steel Grappling Hook",
+    "FOOT": "Thief's Meteor Boots"
+   }
+  },
+  {
+   "id": "112",
+   "name": "Wastelander of Banditry Desert",
+   "two": "Increases Imaginary DMG by 10%.",
+   "four": "When dealing DMG to debuffed enemy targets, the wearer has their CRIT Rate increased by 10%. And when they deal DMG to Imprisoned enemy targets, their CRIT DMG increases by 20%.",
+   "stat2": "Imaginary DMG +10%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Wastelander's Breathing Mask",
+    "HAND": "Wastelander's Desert Terminal",
+    "BODY": "Wastelander's Friar Robe",
+    "FOOT": "Wastelander's Powered Greaves"
+   }
+  },
+  {
+   "id": "113",
+   "name": "Longevous Disciple",
+   "two": "Increases Max HP by 12%.",
+   "four": "When the wearer is hit or has their HP consumed by an ally or themselves, their CRIT Rate increases by 8% for 2 turn(s) and up to 2 stacks.",
+   "stat2": "HP% +12%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Disciple's Prosthetic Eye",
+    "HAND": "Disciple's Ingenium Hand",
+    "BODY": "Disciple's Dewy Feather Garb",
+    "FOOT": "Disciple's Celestial Silk Sandals"
+   }
+  },
+  {
+   "id": "114",
+   "name": "Messenger Traversing Hackerspace",
+   "two": "Increases SPD by 6%.",
+   "four": "When the wearer uses their Ultimate on an ally, SPD for all allies increases by 12% for 1 turn(s). This effect cannot be stacked.",
+   "stat2": "SPD% +6%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Messenger's Holovisor",
+    "HAND": "Messenger's Transformative Arm",
+    "BODY": "Messenger's Secret Satchel",
+    "FOOT": "Messenger's Par-kool Sneakers"
+   }
+  },
+  {
+   "id": "115",
+   "name": "The Ashblazing Grand Duke",
+   "two": "Increases the DMG dealt by Follow-Up ATK by 20%.",
+   "four": "When the wearer uses a Follow-Up ATK, increases the wearer's ATK by 6% for every time the Follow-Up ATK deals DMG. This effect can stack up to 8 time(s) and lasts for 3 turn(s). This effect is removed the next time the wearer uses a Follow-Up ATK.",
+   "stat2": "",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Grand Duke's Crown of Netherflame",
+    "HAND": "Grand Duke's Gloves of Fieryfur",
+    "BODY": "Grand Duke's Robe of Grace",
+    "FOOT": "Grand Duke's Ceremonial Boots"
+   }
+  },
+  {
+   "id": "116",
+   "name": "Prisoner in Deep Confinement",
+   "two": "Increases ATK by 12%.",
+   "four": "For every DoT the enemy target is afflicted with, the wearer will ignore 6% of its DEF when dealing DMG to it. This effect is valid for a max of 3 DoTs.",
+   "stat2": "ATK% +12%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Prisoner's Sealed Muzzle",
+    "HAND": "Prisoner's Leadstone Shackles",
+    "BODY": "Prisoner's Repressive Straitjacket",
+    "FOOT": "Prisoner's Restrictive Fetters"
+   }
+  },
+  {
+   "id": "117",
+   "name": "Pioneer Diver of Dead Waters",
+   "two": "Increases DMG dealt to enemies with debuffs by 12%.",
+   "four": "Increases CRIT Rate by 4%. The wearer deals 8%/12% increased CRIT DMG to enemies with at least 2/3 debuffs. After the wearer inflicts a debuff on enemy targets, the aforementioned effects increase by 100%, lasting for 1 turn(s).",
+   "stat2": "",
+   "stat4": "CRIT Rate +4%",
+   "pieces": {
+    "HEAD": "Pioneer's Heatproof Shell",
+    "HAND": "Pioneer's Lacuna Compass",
+    "BODY": "Pioneer's Sealed Lead Apron",
+    "FOOT": "Pioneer's Starfaring Anchor"
+   }
+  },
+  {
+   "id": "118",
+   "name": "Watchmaker, Master of Dream Machinations",
+   "two": "Increases Break Effect by 16%.",
+   "four": "When the wearer uses their Ultimate on an ally, all allies' Break Effect increases by 30% for 2 turn(s). This effect cannot be stacked.",
+   "stat2": "Break Effect +16%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Watchmaker's Telescoping Lens",
+    "HAND": "Watchmaker's Fortuitous Wristwatch",
+    "BODY": "Watchmaker's Illusory Formal Suit",
+    "FOOT": "Watchmaker's Dream-Concealing Dress Shoes"
+   }
+  },
+  {
+   "id": "119",
+   "name": "Iron Cavalry Against the Scourge",
+   "two": "Increases Break Effect by 16%.",
+   "four": "If the wearer's Break Effect is 150% or higher, the Break DMG dealt to the enemy target ignores 10% of their DEF. If the wearer's Break Effect is 250% or higher, the Super Break DMG dealt to the enemy target additionally ignores 15% of their DEF.",
+   "stat2": "Break Effect +16%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Iron Cavalry's Homing Helm",
+    "HAND": "Iron Cavalry's Crushing Wristguard",
+    "BODY": "Iron Cavalry's Silvery Armor",
+    "FOOT": "Iron Cavalry's Skywalk Greaves"
+   }
+  },
+  {
+   "id": "120",
+   "name": "The Wind-Soaring Valorous",
+   "two": "Increases ATK by 12%.",
+   "four": "Increases the wearer's CRIT Rate by 6%. After the wearer uses a Follow-Up ATK, increases DMG dealt by Ultimate by 36%, lasting for 1 turn(s).",
+   "stat2": "ATK% +12%",
+   "stat4": "CRIT Rate +6%",
+   "pieces": {
+    "HEAD": "Valorous Mask of Northern Skies",
+    "HAND": "Valorous Bracelet of Grappling Hooks",
+    "BODY": "Valorous Plate of Soaring Flight",
+    "FOOT": "Valorous Greaves of Pursuing Hunt"
+   }
+  },
+  {
+   "id": "121",
+   "name": "Sacerdos' Relived Ordeal",
+   "two": "Increases SPD by 6%.",
+   "four": "When using Skill or Ultimate on one ally target, increases the ability target's CRIT DMG by 18%, lasting for 2 turn(s). This effect can stack up to 2 time(s).",
+   "stat2": "SPD% +6%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Sacerdos' Melodic Earrings",
+    "HAND": "Sacerdos' Welcoming Gloves",
+    "BODY": "Sacerdos' Ceremonial Garb",
+    "FOOT": "Sacerdos' Arduous Boots"
+   }
+  },
+  {
+   "id": "122",
+   "name": "Scholar Lost in Erudition",
+   "two": "Increases CRIT Rate by 8%.",
+   "four": "Increases DMG dealt by Skill and Ultimate by 20%. After using Ultimate, additionally increases the DMG dealt by the next Skill by 25%.",
+   "stat2": "CRIT Rate +8%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Scholar's Silver-Rimmed Monocle",
+    "HAND": "Scholar's Auxiliary Knuckle",
+    "BODY": "Scholar's Tweed Jacket",
+    "FOOT": "Scholar's Felt Snowboots"
+   }
+  },
+  {
+   "id": "123",
+   "name": "Hero of Triumphant Song",
+   "two": "Increases ATK by 12%.",
+   "four": "While the wearer's memosprite is on the field, increases the wearer's SPD by 6%. When the wearer's memosprite attacks, increases the wearer's and memosprite's CRIT DMG by 30%, lasting for 2 turn(s).",
+   "stat2": "ATK% +12%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Hero's Wreath of Championship",
+    "HAND": "Hero's Gilded Bracers",
+    "BODY": "Hero's Gallant Golden Armor",
+    "FOOT": "Hero's Firechasing Shinguard"
+   }
+  },
+  {
+   "id": "124",
+   "name": "Poet of Mourning Collapse",
+   "two": "Increases Quantum DMG by 10%.",
+   "four": "Decreases the wearer's SPD by 8%. Before entering battle, if the wearer's SPD is lower than 110/95, increases the wearer's CRIT Rate by 20%/32%. This effect applies to the wearer's memosprite at the same time.",
+   "stat2": "Quantum DMG +10%",
+   "stat4": "SPD% -8%",
+   "pieces": {
+    "HEAD": "Poet's Dill Wreath",
+    "HAND": "Poet's Gilded Bracelet",
+    "BODY": "Poet's Star-Studded Skirt",
+    "FOOT": "Poet's Silver-Studded Shoes"
+   }
+  },
+  {
+   "id": "125",
+   "name": "Warrior Goddess of Sun and Thunder",
+   "two": "Increases SPD by 6%.",
+   "four": "When the wearer or their memosprite provides healing to ally targets other than themselves, the wearer gains \"Gentle Rain,\" which lasts for 2 turn(s) and can only trigger once per turn. While the wearer has \"Gentle Rain,\" SPD increases by 6% and all allies' CRIT DMG increases by 15%. This effect cannot stack.",
+   "stat2": "SPD% +6%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Warrior Goddess's Winged Helm",
+    "HAND": "Warrior Goddess's Cavalry Gauntlets",
+    "BODY": "Warrior Goddess's Dawn Cape",
+    "FOOT": "Warrior Goddess's Honor Spurs"
+   }
+  },
+  {
+   "id": "126",
+   "name": "Wavestrider Captain",
+   "two": "Increases CRIT DMG by 16%.",
+   "four": "When the wearer becomes the target of another ally target's ability, gains 1 stack of \"Help,\" stacking up to 2 time(s). If there are 2 stack(s) of \"Help\" when the wearer uses their Ultimate, consumes all \"Help\" to increase the wearer's ATK by 48% for 1 turn(s).",
+   "stat2": "CRIT DMG +16%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Captain's Navigator Hat",
+    "HAND": "Captain's Lightcatcher Astrolabe",
+    "BODY": "Captain's Wind Mantle",
+    "FOOT": "Captain's Tidal Boots"
+   }
+  },
+  {
+   "id": "127",
+   "name": "World-Remaking Deliverer",
+   "two": "Increases CRIT Rate by 8%.",
+   "four": "After the wearer uses Basic ATK or Skill, if the wearer's memosprite is on the field, increases Max HP of the wearer and their memosprite by 24%, and increases all allies' DMG dealt by 15%, lasting until after the wearer's next use of Basic ATK or Skill.",
+   "stat2": "CRIT Rate +8%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Deliverer's Hood",
+    "HAND": "Deliverer's Sword Gauntlet",
+    "BODY": "Deliverer's Robe of Legacy",
+    "FOOT": "Deliverer's Boots of Pioneering"
+   }
+  },
+  {
+   "id": "128",
+   "name": "Self-Enshrouded Recluse",
+   "two": "The provided Shield Effect increases by 10%.",
+   "four": "Increases the Shield Effect provided by the wearer by 12%. When an ally target holds a Shield provided by the wearer, the ally target's CRIT DMG increases by 15%.",
+   "stat2": "",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Recluse's Wide-Brimmed Fedora",
+    "HAND": "Recluse's Refined Timepiece",
+    "BODY": "Recluse's Camel-Colored Coat",
+    "FOOT": "Recluse's Soft Suede Boots"
+   }
+  },
+  {
+   "id": "129",
+   "name": "Ever-Glorious Magical Girl",
+   "two": "Increases CRIT DMG by 16%.",
+   "four": "The Elation DMG dealt by the wearer and their memosprites ignores 10% of targets' DEF. For every 5 accumulated Punchline allies gain, the Elation DMG dealt additionally ignores 1% of targets' DEF, stacking up to 10 time(s).",
+   "stat2": "CRIT DMG +16%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Magical Girl's Shining Medal",
+    "HAND": "Magical Girl's Protective Gloves",
+    "BODY": "Magical Girl's Everdance Battle Skirt",
+    "FOOT": "Magical Girl's Contract Boots"
+   }
+  },
+  {
+   "id": "130",
+   "name": "Diviner of Distant Reach",
+   "two": "Increases SPD by 6%.",
+   "four": "Before entering combat, if the wearer's SPD is greater than or equal to 120/160, increases the wearer's CRIT Rate by 10%/18%. When the wearer uses Elation Skill for the first time in each battle, increases all allies' Elation by 10%. This effect cannot stack.",
+   "stat2": "SPD% +6%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Diviner's Extrapolation Jade Abacus",
+    "HAND": "Diviner's Ingenium Prosthetic Hand",
+    "BODY": "Diviner's Astral Robe",
+    "FOOT": "Diviner's Cloud-Soaring Boots"
+   }
+  },
+  {
+   "id": "131",
+   "name": "As Navigator Isee Sees It",
+   "two": "Increases ATK by 12%.",
+   "four": "When the wearer enters combat or uses Skill, the DMG dealt by their Skill and Ultimate increases by 18%, stacking up to 3 time(s). At the start of the wearer's turn or after using Ultimate, removes 1 stack(s) of this effect.",
+   "stat2": "ATK% +12%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Navigator's Deep Space Mirror",
+    "HAND": "Navigator's Game Die",
+    "BODY": "Navigator's Astral Chart Uniform",
+    "FOOT": "Navigator's Everstride Boots"
+   }
+  },
+  {
+   "id": "132",
+   "name": "Divine-Querying Master Smith",
+   "two": "Increases Max HP by 12%.",
+   "four": "Increases the wearer's CRIT DMG dealt to enemy targets in the DEF reduction state by 28%. After the wearer inflicts the DEF reduction state on an enemy target, all allies gain \"Comburent\" for 2 turn(s). This effect cannot be stacked. The DMG dealt by ally targets with \"Comburent\" increases by 15%. This effect can be triggered again after the wearer uses an attack.",
+   "stat2": "HP% +12%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Smith's Fire Beast Mask",
+    "HAND": "Smith's Damascus Steel Gauntlets",
+    "BODY": "Smith's Fireproof Garment",
+    "FOOT": "Smith's Unbridled Boots"
+   }
+  },
+  {
+   "id": "133",
+   "name": "Dreamlit Actor",
+   "two": "Increases SPD by 6%.",
+   "four": "When the wearer uses their Skill or Ultimate on one other ally target, increases the ability target's Elation by 16%, lasting for 3 turn(s). If the wearer has 10 or more points of Certified Banger, additionally increases all ally targets' CRIT DMG by 12%, lasting for 3 turn(s).",
+   "stat2": "SPD% +6%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Actor's Weeping Masque",
+    "HAND": "Actor's Vibrant Handfan",
+    "BODY": "Actor's Jester Garb",
+    "FOOT": "Actor's Crescent Dance Boots"
+   }
+  },
+  {
+   "id": "134",
+   "name": "The Edacious Heretic",
+   "two": "Increases CRIT DMG by 16%.",
+   "four": "Increases DMG dealt by the wearer's Basic ATK by 36%. When the wearer uses Basic ATK, increases the wearer's ATK by 20%, lasting for 2 turn(s).",
+   "stat2": "CRIT DMG +16%",
+   "stat4": "",
+   "pieces": {
+    "HEAD": "Heretic's Cranial Apparatus",
+    "HAND": "Heretic's Injection Gloves",
+    "BODY": "Heretic's Straitjacket of Reason",
+    "FOOT": "Heretic's Ravenous Ankle-Boots"
+   }
+  }
+ ],
+ "planar": [
+  {
+   "id": "301",
+   "name": "Space Sealing Station",
+   "two": "Increases the wearer's ATK by 12%. When the wearer's SPD reaches 120 or higher, the wearer's ATK increases by an extra 12%.",
+   "stat2": "ATK% +12%",
+   "pieces": {
+    "NECK": "Herta's Space Station",
+    "OBJECT": "Herta's Wandering Trek"
+   }
+  },
+  {
+   "id": "302",
+   "name": "Fleet of the Ageless",
+   "two": "Increases the wearer's Max HP by 12%. When the wearer's SPD reaches 120 or higher, all allies' ATK increases by 8%.",
+   "stat2": "HP% +12%",
+   "pieces": {
+    "NECK": "The Xianzhou Luofu's Celestial Ark",
+    "OBJECT": "The Xianzhou Luofu's Ambrosial Arbor Vines"
+   }
+  },
+  {
+   "id": "303",
+   "name": "Pan-Cosmic Commercial Enterprise",
+   "two": "Increases the wearer's Effect Hit Rate by 10%. Meanwhile, the wearer's ATK increases by an amount that is equal to 25% of the current Effect Hit Rate, up to a maximum increase of 25%.",
+   "stat2": "Effect Hit Rate +10%",
+   "pieces": {
+    "NECK": "The IPC's Mega HQ",
+    "OBJECT": "The IPC's Trade Route"
+   }
+  },
+  {
+   "id": "304",
+   "name": "Belobog of the Architects",
+   "two": "Increases the wearer's DEF by 15%. When the wearer's Effect Hit Rate is 50% or higher, the wearer gains an extra 15% DEF.",
+   "stat2": "DEF% +15%",
+   "pieces": {
+    "NECK": "Belobog's Fortress of Preservation",
+    "OBJECT": "Belobog's Iron Defense"
+   }
+  },
+  {
+   "id": "305",
+   "name": "Celestial Differentiator",
+   "two": "Increases the wearer's CRIT DMG by 16%. When the wearer's current CRIT DMG reaches 120% or higher, after entering battle, the wearer's CRIT Rate increases by 60% until the end of their first attack.",
+   "stat2": "CRIT DMG +16%",
+   "pieces": {
+    "NECK": "Planet Screwllum's Mechanical Sun",
+    "OBJECT": "Planet Screwllum's Ring System"
+   }
+  },
+  {
+   "id": "306",
+   "name": "Inert Salsotto",
+   "two": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 50% or higher, the DMG dealt by the wearer's Ultimate and Follow-Up ATK increases by 15%.",
+   "stat2": "CRIT Rate +8%",
+   "pieces": {
+    "NECK": "Salsotto's Moving City",
+    "OBJECT": "Salsotto's Terminator Line"
+   }
+  },
+  {
+   "id": "307",
+   "name": "Talia: Kingdom of Banditry",
+   "two": "Increases the wearer's Break Effect by 16%. When the wearer's SPD reaches 145 or higher, the wearer's Break Effect increases by an extra 20%.",
+   "stat2": "Break Effect +16%",
+   "pieces": {
+    "NECK": "Talia's Nailscrap Town",
+    "OBJECT": "Talia's Exposed Electric Wire"
+   }
+  },
+  {
+   "id": "308",
+   "name": "Sprightly Vonwacq",
+   "two": "Increases the wearer's Energy Regeneration Rate by 5%. When the wearer's SPD reaches 120 or higher, the wearer's action is Advanced Forward by 40% immediately upon entering battle.",
+   "stat2": "Energy Regen Rate +5%",
+   "pieces": {
+    "NECK": "Vonwacq's Island of Birth",
+    "OBJECT": "Vonwacq's Islandic Coast"
+   }
+  },
+  {
+   "id": "309",
+   "name": "Rutilant Arena",
+   "two": "Increases the wearer's CRIT Rate by 8%. When the wearer's current CRIT Rate reaches 70% or higher, DMG dealt by Basic ATK and Skill increases by 20%.",
+   "stat2": "CRIT Rate +8%",
+   "pieces": {
+    "NECK": "Taikiyan Laser Stadium",
+    "OBJECT": "Taikiyan's Arclight Race Track"
+   }
+  },
+  {
+   "id": "310",
+   "name": "Broken Keel",
+   "two": "Increases the wearer's Effect RES by 10%. When the wearer's Effect RES is at 30% or higher, all allies' CRIT DMG increases by 10%.",
+   "stat2": "Effect RES +10%",
+   "pieces": {
+    "NECK": "Insumousu's Whalefall Ship",
+    "OBJECT": "Insumousu's Frayed Hawser"
+   }
+  },
+  {
+   "id": "311",
+   "name": "Firmament Frontline: Glamoth",
+   "two": "Increases the wearer's ATK by 12%. When the wearer's SPD is equal to or higher than 135/160, the wearer deals 12%/18% more DMG.",
+   "stat2": "ATK% +12%",
+   "pieces": {
+    "NECK": "Glamoth's Iron Cavalry Regiment",
+    "OBJECT": "Glamoth's Silent Tombstone"
+   }
+  },
+  {
+   "id": "312",
+   "name": "Penacony, Land of the Dreams",
+   "two": "Increases wearer's Energy Regeneration Rate by 5%. Increases DMG by 10% for all other allies that are of the same Type as the wearer.",
+   "stat2": "Energy Regen Rate +5%",
+   "pieces": {
+    "NECK": "Penacony's Grand Hotel",
+    "OBJECT": "Penacony's Dream-Seeking Tracks"
+   }
+  },
+  {
+   "id": "313",
+   "name": "Sigonia, the Unclaimed Desolation",
+   "two": "Increases the wearer's CRIT Rate by 4%. When an enemy target gets defeated, the wearer's CRIT DMG increases by 4%, stacking up to 10 time(s).",
+   "stat2": "CRIT Rate +4%",
+   "pieces": {
+    "NECK": "Sigonia's Gaiathra Berth",
+    "OBJECT": "Sigonia's Knot of Cyclicality"
+   }
+  },
+  {
+   "id": "314",
+   "name": "Izumo Gensei and Takama Divine Realm",
+   "two": "Increases the wearer's ATK by 12%. When entering battle, if at least one teammate follows the same Path as the wearer, then the wearer's CRIT Rate increases by 12%.",
+   "stat2": "ATK% +12%",
+   "pieces": {
+    "NECK": "Izumo's Magatsu no Morokami",
+    "OBJECT": "Izumo's Blades of Origin and End"
+   }
+  },
+  {
+   "id": "315",
+   "name": "Duran, Dynasty of Running Wolves",
+   "two": "When an ally character uses a Follow-Up ATK, the wearer gains 1 stack of \"Merit,\" stacking up to 5 time(s). Each stack of \"Merit\" increases the DMG dealt by the wearer's Follow-Up ATKs by 5%. When there are 5 stacks, additionally increases the wearer's CRIT DMG by 25%.",
+   "stat2": "",
+   "pieces": {
+    "NECK": "Duran's Tent of Golden Sky",
+    "OBJECT": "Duran's Mechabeast Bridle"
+   }
+  },
+  {
+   "id": "316",
+   "name": "Forge of the Kalpagni Lantern",
+   "two": "Increases the wearer's SPD by 6%. When the wearer hits an enemy target that has Fire Weakness, the wearer's Break Effect increases by 40%, lasting for 1 turn(s).",
+   "stat2": "SPD% +6%",
+   "pieces": {
+    "NECK": "Forge's Lotus Lantern Wick",
+    "OBJECT": "Forge's Heavenly Flamewheel Silk"
+   }
+  },
+  {
+   "id": "317",
+   "name": "Lushaka, the Sunken Seas",
+   "two": "Increases the wearer's Energy Regeneration Rate by 5%. If the wearer is not the first character in the team lineup, then increases the ATK of the first character in the team lineup by 12%.",
+   "stat2": "Energy Regen Rate +5%",
+   "pieces": {
+    "NECK": "Lushaka's Waterscape",
+    "OBJECT": "Lushaka's Twinlanes"
+   }
+  },
+  {
+   "id": "318",
+   "name": "The Wondrous BananAmusement Park",
+   "two": "Increases the wearer's CRIT DMG by 16%. When a target summoned by the wearer is on the field, CRIT DMG additionally increases by 32%.",
+   "stat2": "CRIT DMG +16%",
+   "pieces": {
+    "NECK": "BananAmusement Park's BananAxis Plaza",
+    "OBJECT": "BananAmusement Park's Memetic Cables"
+   }
+  },
+  {
+   "id": "319",
+   "name": "Bone Collection's Serene Demesne",
+   "two": "Increases the wearer's Max HP by 12%. When the wearer's Max HP is 5000 or higher, increases the wearer's and their memosprite's CRIT DMG by 28%.",
+   "stat2": "HP% +12%",
+   "pieces": {
+    "NECK": "Aidonia's Deceased Gravestones",
+    "OBJECT": "Aidonia's Deathward Bone Chains"
+   }
+  },
+  {
+   "id": "320",
+   "name": "Giant Tree of Rapt Brooding",
+   "two": "Increases the wearer's SPD by 6%. When the wearer's SPD is 135/180 or higher, the wearer and their memosprite's Outgoing Healing increases by 12%/20%.",
+   "stat2": "SPD% +6%",
+   "pieces": {
+    "NECK": "Grove of Epiphany's Pondering Colossus",
+    "OBJECT": "Grove of Epiphany's Interwoven Veins"
+   }
+  },
+  {
+   "id": "321",
+   "name": "Arcadia of Woven Dreams",
+   "two": "When the number of ally targets on the field is not equal to 4, for every 1 additional/missing ally target, increases the DMG dealt by the wearer and their memosprite by 9%/12%, stacking up to 4/3 time(s).",
+   "stat2": "",
+   "pieces": {
+    "NECK": "Membrance Maze's Serene Treehouse",
+    "OBJECT": "Membrance Maze's Wishing Whistle"
+   }
+  },
+  {
+   "id": "322",
+   "name": "Revelry by the Sea",
+   "two": "Increases the wearer's ATK by 12%. When the wearer's ATK is higher than or equal to 2400/3600, increases the DoT DMG dealt by 12%/24% respectively.",
+   "stat2": "ATK% +12%",
+   "pieces": {
+    "NECK": "Warbling Shores' Blazing Beacon",
+    "OBJECT": "Warbling Shores' Cantillation Trail"
+   }
+  },
+  {
+   "id": "323",
+   "name": "Amphoreus, The Eternal Land",
+   "two": "Increases the wearer's CRIT Rate by 8%. While the wearer's memosprite is on the field, increases all allies' SPD by 8%. This effect cannot be stacked.",
+   "stat2": "CRIT Rate +8%",
+   "pieces": {
+    "NECK": "Last West Wind of Amphoreus",
+    "OBJECT": "Eternal Verses of Amphoreus"
+   }
+  },
+  {
+   "id": "324",
+   "name": "Tengoku@Livestream",
+   "two": "Increases the wearer's CRIT DMG by 16%. If 3 or more Skill Points are consumed in the same turn, additionally increases the wearer's CRIT DMG by 32%, lasting for 3 turns.",
+   "stat2": "CRIT DMG +16%",
+   "pieces": {
+    "NECK": "Livestream's Protean Vistas",
+    "OBJECT": "Livestream's Chatter Banter"
+   }
+  },
+  {
+   "id": "325",
+   "name": "Punklorde Stage Zero",
+   "two": "Increases the wearer's Elation by 8%. When Elation reaches 40%/80% for the first time in combat, increases the wearer's CRIT DMG by 20%/32%.",
+   "stat2": "Elation +8%",
+   "pieces": {
+    "NECK": "Punklorde's Rainbow City",
+    "OBJECT": "Punklorde's Data Deluge"
+   }
+  },
+  {
+   "id": "326",
+   "name": "City of Converging Stars",
+   "two": "When the wearer uses Follow-Up ATK, increases ATK by 24% for 2 turn(s). When an enemy target gets defeated, increases CRIT DMG for all allies by 12% in the current battle. This effect cannot stack.",
+   "stat2": "",
+   "pieces": {
+    "NECK": "Astropolis Media Headquarters",
+    "OBJECT": "Astropolis Employee Credentials"
+   }
+  },
+  {
+   "id": "327",
+   "name": "Fallen Star Anchorage",
+   "two": "Increases the wearer's CRIT Rate by 8%. When entering combat, if the wearer and another teammate are both Trailblaze Companions characters, increases the wearer's CRIT DMG by 32%.",
+   "stat2": "CRIT Rate +8%",
+   "pieces": {
+    "NECK": "Stranded Express at the Anchorage",
+    "OBJECT": "Silver Rails of the Anchorage"
+   }
+  },
+  {
+   "id": "328",
+   "name": "Cosmic Life Sciences Institute",
+   "two": "When entering combat, if the wearer's Max Energy is greater than or equal to 200, for every 1 excess point, increases the wearer's DMG dealt by 0.2%, up to a max increase of 32%.",
+   "stat2": "",
+   "pieces": {
+    "NECK": "Central Synapse of the Life Sciences Institute",
+    "OBJECT": "Peripheral Conduits of the Life Sciences Institute"
+   }
+  },
+  {
+   "id": "329",
+   "name": "God's Moment of Joy",
+   "two": "Increases the wearer's SPD by 6%. When the wearer's Elation stat reaches 40% or higher, advances the wearer's action by 40% immediately upon entering combat.",
+   "stat2": "SPD% +6%",
+   "pieces": {
+    "NECK": "Moment of Joy's Eternal Stage",
+    "OBJECT": "Moment of Joy's Magic Prop"
+   }
+  },
+  {
+   "id": "330",
+   "name": "Subspace ASC Center",
+   "two": "Increases the wearer's SPD by 6%. When the wearer's SPD reaches 145 or higher, increases all allies' Break Effect by 18% after entering combat. This effect cannot stack.",
+   "stat2": "SPD% +6%",
+   "pieces": {
+    "NECK": "ASC Dark Fissure",
+    "OBJECT": "ASC Negative Film"
+   }
+  }
+ ]
+}

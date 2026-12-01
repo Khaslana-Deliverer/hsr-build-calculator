@@ -1,0 +1,182 @@
+{
+ "Head": [
+  {
+   "stat": "HP",
+   "base": 112.896,
+   "perLevel": 39.5136,
+   "lv15": 705.6
+  }
+ ],
+ "Hands": [
+  {
+   "stat": "ATK",
+   "base": 56.448,
+   "perLevel": 19.7568,
+   "lv15": 352.8
+  }
+ ],
+ "Body (Chest)": [
+  {
+   "stat": "HP%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "ATK%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "DEF%",
+   "base": 0.0864,
+   "perLevel": 0.03024,
+   "lv15": 0.54
+  },
+  {
+   "stat": "CRIT Rate",
+   "base": 0.05184,
+   "perLevel": 0.018144,
+   "lv15": 0.324
+  },
+  {
+   "stat": "CRIT DMG",
+   "base": 0.10368,
+   "perLevel": 0.036288,
+   "lv15": 0.648
+  },
+  {
+   "stat": "Outgoing Healing",
+   "base": 0.055296,
+   "perLevel": 0.019354,
+   "lv15": 0.3456
+  },
+  {
+   "stat": "Effect Hit Rate",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  }
+ ],
+ "Feet (Boots)": [
+  {
+   "stat": "HP%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "ATK%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "DEF%",
+   "base": 0.0864,
+   "perLevel": 0.03024,
+   "lv15": 0.54
+  },
+  {
+   "stat": "SPD",
+   "base": 4.032,
+   "perLevel": 1.4,
+   "lv15": 25.032
+  }
+ ],
+ "Planar Sphere (Orb)": [
+  {
+   "stat": "HP%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "ATK%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "DEF%",
+   "base": 0.0864,
+   "perLevel": 0.03024,
+   "lv15": 0.54
+  },
+  {
+   "stat": "Physical DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Fire DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Ice DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Lightning DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Wind DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Quantum DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  },
+  {
+   "stat": "Imaginary DMG",
+   "base": 0.062208,
+   "perLevel": 0.021773,
+   "lv15": 0.3888
+  }
+ ],
+ "Link Rope (Rope)": [
+  {
+   "stat": "Break Effect",
+   "base": 0.10368,
+   "perLevel": 0.036288,
+   "lv15": 0.648
+  },
+  {
+   "stat": "Energy Regen Rate",
+   "base": 0.031104,
+   "perLevel": 0.010886,
+   "lv15": 0.1944
+  },
+  {
+   "stat": "HP%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "ATK%",
+   "base": 0.06912,
+   "perLevel": 0.024192,
+   "lv15": 0.432
+  },
+  {
+   "stat": "DEF%",
+   "base": 0.0864,
+   "perLevel": 0.03024,
+   "lv15": 0.54
+  }
+ ]
+}
