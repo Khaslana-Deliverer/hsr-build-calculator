@@ -15,6 +15,7 @@ def stats(text):
 
 sets = load("relic_sets")
 icons = load("trace_icons")
+eidolons = load("eidolons")  # same six for Original and Enhanced
 chars = []
 for c in load("characters"):
     s = c["stats"]
@@ -22,7 +23,7 @@ for c in load("characters"):
         "key": f"{c['id']}{'e' if c['version'] == 'Enhanced' else ''}", "name": c["name"], "version": c["version"],
         "rarity": c["rarity"], "path": c["path"], "element": c["element"], "energy": c["energy"],
         "hp": s["hp"], "atk": s["atk"], "def": s["def"], "spd": s["spd"], "cr": s["crit_rate"], "cd": s["crit_dmg"],
-        "traces": c["traces"],
+        "traces": c["traces"], "eid": eidolons[c["id"]],
         "major": [dict(m, icon=i) for m, i in zip(c["major"], icons[f"{c['id']}{'e' if c['version'] == 'Enhanced' else ''}"], strict=True)]})
 out = {
     "version": "4.7",

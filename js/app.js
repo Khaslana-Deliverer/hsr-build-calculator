@@ -8,6 +8,10 @@
     "Outgoing Healing", "Elation", "All DMG", "Basic ATK DMG", "Skill DMG", "Ultimate DMG", "Follow-Up DMG", "DoT DMG", "DEF Ignore", ...K.ELEMENTS.map(e => e + " DMG")];
   const CORE = ["HP", "ATK", "DEF", "SPD", "CRIT Rate", "CRIT DMG", "Break Effect", "Effect Hit Rate", "Effect RES", "Energy Regen Rate", "Outgoing Healing", "Elation"];
   let view = "battle", b, msgTimer;
+  const REC = (globalThis.HSR_REC || { chars: {} });
+  // Recommended relics for the chosen character (from Fribbels HSR Optimizer, see tools/build_recommended.py).
+  const rec = () => REC.chars[b.char] || { subs: [], mains: {}, four: [], two: [], planar: [] };
+  const star = (on, t) => (on ? "★ " : "") + t; // thin space keeps the box narrow
 
   const trunc = (x, k) => Math.floor(x * k + 1e-6) / k;
   // Matches the game: rounds down.
@@ -16,7 +20,7 @@
 
   function emptyBuild() {
     return {
-      name: "", char: "1308", cav: { mode: "4", a: "", b: "" }, pla: "", lc: { id: "", s: 1 }, extra: [], cond: {},
+      name: "", char: "1308", eid: 0, cav: { mode: "4", a: "", b: "" }, pla: "", lc: { id: "", s: 1 }, extra: [], cond: {},
       pieces: D.mains.map(m => ({ main: Object.keys(m.options)[0], start: 4, subs: [0, 1, 2, 3].map(() => ({ s: "", n: 0 })) }))
     };
   }
@@ -34,6 +38,7 @@
     if (!x || typeof x !== "object") return d;
     d.name = String(x.name || "").slice(0, 40);
     if (K.charByKey[x.char]) d.char = x.char;
+    d.eid = Math.min(6, Math.max(0, Math.floor(+x.eid) || 0));
     const cav = id => D.cavern.some(s => s.id === id) ? id : "";
     if (x.cav) d.cav = { mode: x.cav.mode === "22" ? "22" : "4", a: cav(x.cav.a), b: cav(x.cav.b) };
     d.pla = D.planar.some(s => s.id === x.pla) ? x.pla : "";
@@ -69,7 +74,17 @@
       <div class="facts"><span class="tag ${c.element}">${img("element/" + c.element, "i-stat")}${c.element}</span><span class="tag">${img("path/" + c.path, "i-stat")}${esc(c.path)}</span><span>${c.energy ? "Energy " + c.energy : "No Energy"}</span></div>
       <div class="four">${[["HP", c.hp], ["ATK", c.atk], ["DEF", c.def], ["SPD", c.spd]].map(([s, v]) => `<div><b>${Math.floor(v)}</b><span>Base ${s}</span></div>`).join("")}</div>
       <p class="small"><span class="muted">Small traces, included:</span> ${Object.entries(c.traces).map(([s, v]) => esc(s) + " +" + (K.FLAT.has(s) ? v : +(v * 100).toFixed(1) + "%")).join(", ")}</p>
-      <details id="major"><summary>Large traces (${c.major.length}), not included in stats</summary><dl>${c.major.map(m => `<div class="trace">${img("trace/" + m.icon, "i-trace")}<div><dt>${esc(m.name)} <span class="muted small">${esc(m.unlock)}</span></dt><dd>${esc(m.effect)}</dd></div></div>`).join("")}</dl></details>`;
+      <details id="major"><summary>Large traces (${c.major.length}), not included in stats</summary><dl>${c.major.map(m => `<div class="trace">${img("trace/" + m.icon, "i-trace")}<div><dt>${esc(m.name)} <span class="muted small">${esc(m.unlock)}</span></dt><dd>${esc(m.effect)}</dd></div></div>`).join("")}</dl></details>
+      ${drawEidolons(c)}`;
+  }
+  // Eidolon level and what each one does. Effects are listed, not added to the stats.
+  function drawEidolons(c) {
+    const e = b.eid;
+    return `<h3>Eidolons</h3>
+      <label class="field si"><span>Eidolon <b id="eid-val">E${e}</b></span><input type="range" id="eid" min="0" max="6" step="1" value="${e}" aria-valuetext="E${e}">
+        <span class="si-ticks" aria-hidden="true">${[0, 1, 2, 3, 4, 5, 6].map(i => `<i${i === e ? ' class="on"' : ""}>E${i}</i>`).join("")}</span></label>
+      <details id="eids"><summary>What each Eidolon does${e ? ` (${e} active)` : ""}</summary><dl>${c.eid.map((x, i) => `<div class="trace${i < e ? "" : " off"}">${img("eidolon/" + x.icon, "i-trace")}<div><dt>E${i + 1} ${esc(x.name)}${i < e ? ` <span class="rec small">Active</span>` : ""}</dt><dd>${esc(x.text).replace(/\n/g, "<br>")}</dd></div></div>`).join("")}</dl></details>
+      <p class="small muted">Eidolon effects are not added to the stats. Add any stat bonus under Extra bonuses.</p>`;
   }
   function drawCone() {
     const l = K.coneById[b.lc.id], c = K.charByKey[b.char], works = K.coneWorks(b);
@@ -92,7 +107,16 @@
       <div class="effect">${A ? text(2, A.two) + (four ? text(4, A.four) : "") : ""}${!four && B ? text(2, B.two) : ""}</div>
       ${set("pick-pla", "Planar set", P)}
       <div class="effect">${P ? text(2, P.two) : ""}</div>
+      ${recLine()}
       <div class="conds" id="conds"></div>`;
+  }
+  // One line naming the recommended sets, so they show without opening the picker.
+  function recLine() {
+    const r = rec(), n = id => esc(K.setById[id].name), parts = [];
+    if (r.four.length) parts.push(r.four.map(n).join(" or ") + " (4-piece)");
+    if (r.two.length) parts.push(r.two.map(n).join(" + ") + " (2 + 2)");
+    if (r.planar.length) parts.push(r.planar.map(n).join(" or ") + " (planar)");
+    return parts.length ? `<p class="small"><span class="rec">★ Recommended:</span> ${parts.join("; ")}.</p>` : "";
   }
   function drawConds(res) {
     const list = K.effects(b).filter(e => e.label);
@@ -129,12 +153,12 @@
   function drawPieces() {
     $("pieces").innerHTML = b.pieces.map((p, i) => {
       const m = D.mains[i], left = K.maxUpgrades(p) - K.used(p), names = Object.keys(m.options);
-      const taken = new Set([p.main, ...p.subs.map(s => s.s)]);
+      const taken = new Set([p.main, ...p.subs.map(s => s.s)]), r = rec();
       return `<article class="piece"><div class="piece-head">${pieceArt(i)}<div><h3>${esc(m.piece)}</h3><span class="left-count ${left ? "" : "full"}">${left ? left + (left === 1 ? " upgrade left" : " upgrades left") : "All upgrades used"}</span></div>
           <label class="field start"><span>Substats at start</span><select id="start-${i}" data-start="${i}">${opt(4, "4", p.start === 4)}${opt(3, "3", p.start === 3)}</select></label></div>
-        <div class="main-row">${statIcon(p.main)}<select id="main-${i}" data-main="${i}" aria-label="${esc(m.piece)} main stat"${names.length < 2 ? " disabled" : ""}>${names.map(s => opt(s, s, s === p.main)).join("")}</select>
+        <div class="main-row">${statIcon(p.main)}<select id="main-${i}" data-main="${i}" aria-label="${esc(m.piece)} main stat"${names.length < 2 ? " disabled" : ""}>${names.map(s => opt(s, star(names.length > 1 && (r.mains[i] || []).includes(s), s), s === p.main)).join("")}</select>
         <span class="main-val">${K.FLAT.has(p.main) ? show(p.main, m.options[p.main]) : (m.options[p.main] * 100).toFixed(1) + "%"}</span></div>
-        ${p.subs.map((s, k) => `<div class="sub">${s.s ? statIcon(s.s) : `<span class="i-stat"></span>`}<select id="sub-${i}-${k}" data-sub="${i}-${k}" aria-label="${esc(m.piece)} substat ${k + 1}">${opt("", "No substat", !s.s)}${K.SUBS.map(x => opt(x, x, x === s.s, x !== s.s && taken.has(x))).join("")}</select>
+        ${p.subs.map((s, k) => `<div class="sub">${s.s ? statIcon(s.s) : `<span class="i-stat"></span>`}<select id="sub-${i}-${k}" data-sub="${i}-${k}" aria-label="${esc(m.piece)} substat ${k + 1}">${opt("", "No substat", !s.s)}${K.SUBS.map(x => opt(x, star(r.subs.includes(x), x), x === s.s, x !== s.s && taken.has(x))).join("")}</select>
           <button type="button" id="dn-${i}-${k}" data-roll="${i}-${k}-d" aria-label="One less roll"${s.n > 0 ? "" : " disabled"}>−</button>
           <span class="pips" role="img" aria-label="${s.n} upgrades">${[0, 1, 2, 3, 4, 5].map(q => `<i class="${s.s && q === 0 ? "f" : s.s && q <= s.n ? "u" : ""}"></i>`).join("")}</span>
           <button type="button" id="up-${i}-${k}" data-roll="${i}-${k}-u" aria-label="One more roll"${s.s && s.n < 5 && left > 0 ? "" : " disabled"}>+</button>
@@ -163,9 +187,10 @@
     $("delete").disabled = !$("saved").value;
   }
   function draw() {
-    const id = document.activeElement && document.activeElement.id, open = $("major") && $("major").open;
+    const id = document.activeElement && document.activeElement.id, open = $("major") && $("major").open, openE = $("eids") && $("eids").open;
     drawCharacter(); drawCone(); drawSets(); drawExtras(); drawPieces(); drawResults(); drawSaved();
     if (open) $("major").open = true;
+    if (openE) $("eids").open = true;
     $("build-name").value = b.name;
     if (id && $(id)) $(id).focus({ preventScroll: true });
     writeStore({ current: b });
@@ -173,15 +198,17 @@
   // ---- picture picker
   let pk = "";
   const PICK = {
-    "pick-char": { title: "Choose a character", none: false, cur: () => charId(K.charByKey[b.char]), set: v => { if (v !== charId(K.charByKey[b.char])) b.char = v; },
+    "pick-char": { title: "Choose a character", none: false, cur: () => charId(K.charByKey[b.char]), set: v => { if (v !== charId(K.charByKey[b.char])) { b.char = v; b.eid = 0; } },
       items: () => D.chars.filter(c => c.version !== "Enhanced").map(c => ({ v: c.key, t: c.name, pic: "char/" + charId(c), path: c.path, el: c.element, r: c.rarity, sub: c.element + ", " + c.path + (hasEnhanced(c) ? ", can be Enhanced" : "") })).sort((x, y) => x.t.localeCompare(y.t)) },
     "pick-lc": { title: "Choose a Light Cone", none: true, cur: () => b.lc.id, set: v => { b.lc.id = v; },
       items: () => D.cones.map(l => ({ v: l.id, t: l.name, pic: "lc/" + l.id, path: l.path, r: l.rarity, sub: l.rarity + "-star, " + l.path })) },
-    "pick-cav-a": { title: "Choose a cavern set", none: true, cur: () => b.cav.a, set: v => { b.cav.a = v; }, items: () => sets(D.cavern, b.cav.mode === "22" ? b.cav.b : "") },
-    "pick-cav-b": { title: "Choose the second 2-piece", none: true, cur: () => b.cav.b, set: v => { b.cav.b = v; }, items: () => sets(D.cavern, b.cav.a) },
-    "pick-pla": { title: "Choose a planar set", none: true, cur: () => b.pla, set: v => { b.pla = v; }, items: () => sets(D.planar, "") }
+    "pick-cav-a": { title: "Choose a cavern set", none: true, cur: () => b.cav.a, set: v => { b.cav.a = v; }, items: () => sets(D.cavern, b.cav.mode === "22" ? b.cav.b : "", b.cav.mode === "22" ? rec().two : rec().four) },
+    "pick-cav-b": { title: "Choose the second 2-piece", none: true, cur: () => b.cav.b, set: v => { b.cav.b = v; }, items: () => sets(D.cavern, b.cav.a, rec().two) },
+    "pick-pla": { title: "Choose a planar set", none: true, cur: () => b.pla, set: v => { b.pla = v; }, items: () => sets(D.planar, "", rec().planar) }
   };
-  const sets = (list, skip) => list.filter(s => s.id !== skip).map(s => ({ v: s.id, t: s.name, pic: "set/" + s.id, sub: s.two + " " + (s.four || ""), long: true }));
+  // Recommended sets go first, in the order the source ranks them.
+  const sets = (list, skip, good = []) => list.filter(s => s.id !== skip).map(s => ({ v: s.id, t: s.name, pic: "set/" + s.id, sub: s.two + " " + (s.four || ""), long: true, rec: good.includes(s.id) }))
+    .sort((x, y) => (x.rec ? good.indexOf(x.v) : 99) - (y.rec ? good.indexOf(y.v) : 99));
   function openPicker(id) {
     pk = id;
     const items = PICK[id].items(), uniq = k => [...new Set(items.map(x => x[k]).filter(Boolean))].sort();
@@ -198,7 +225,7 @@
     const q = $("pq").value.trim().toLowerCase(), val = i => ($(i) ? $(i).value : ""), path = val("pf-path"), el = val("pf-el"), cur = PICK[pk].cur();
     const list = PICK[pk].items().filter(x => (!q || (x.t + " " + (x.long ? x.sub : "")).toLowerCase().includes(q)) && (!path || x.path === path) && (!el || x.el === el));
     $("pk-list").innerHTML = (PICK[pk].none && !q ? `<button type="button" class="tile" data-choose=""><span class="i-tile"></span><span><b>None</b></span></button>` : "") +
-      list.map(x => `<button type="button" class="tile r${x.r || 0}" data-choose="${esc(x.v)}"${x.v === cur ? ' aria-current="true"' : ""}>${img(x.pic, "i-tile")}<span><b>${esc(x.t)}</b><span class="muted small">${esc(x.sub)}</span></span></button>`).join("") +
+      list.map(x => `<button type="button" class="tile r${x.r || 0}" data-choose="${esc(x.v)}"${x.v === cur ? ' aria-current="true"' : ""}>${img(x.pic, "i-tile")}<span><b>${esc(x.t)}</b>${x.rec ? `<span class="rec small">★ Recommended</span>` : ""}<span class="muted small">${esc(x.sub)}</span></span></button>`).join("") +
       (list.length ? "" : `<p class="muted">Nothing matches. Clear the search or filters.</p>`);
   }
   const choose = v => PICK[pk].set(v);
@@ -212,6 +239,7 @@
   document.addEventListener("change", ev => {
     const t = ev.target, v = t.value, d = t.dataset;
     if (t.id === "lc-s") b.lc.s = +v;
+    else if (t.id === "eid") b.eid = +v;
     else if (t.id.startsWith("pf-")) return drawPicker();
     else if (d.cond) { b.cond[d.cond] = t.type === "checkbox" ? t.checked : +v; return quick(); }
     else if (d.main) { const p = b.pieces[+d.main]; p.main = v; K.tidy(p, +d.main); }
@@ -229,7 +257,10 @@
     const t = ev.target;
     if (t.id === "build-name") { b.name = t.value.trim(); writeStore({ current: b }); }
     else if (t.id === "pq") drawPicker();
-    else if (t.id === "lc-s") { $("lc-s-val").textContent = "S" + t.value; t.setAttribute("aria-valuetext", "S" + t.value); } // while dragging; the rest redraws on release
+    else if (t.id === "lc-s" || t.id === "eid") { // while dragging; the rest redraws on release
+      const tx = (t.id === "eid" ? "E" : "S") + t.value;
+      $(t.id + "-val").textContent = tx; t.setAttribute("aria-valuetext", tx);
+    }
     else if (t.id.startsWith("ex-v-")) { b.extra[+t.dataset.ex].v = parseFloat(t.value) || 0; quick(); }
   });
   document.addEventListener("click", ev => {

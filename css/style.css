@@ -90,6 +90,7 @@ dd { margin: 2px 0 0; color: var(--muted); font-size: 14px; }
 .main-val { display: flex; gap: 4px; align-items: center; justify-content: flex-end; font: 600 18px/36px var(--display); text-align: right; font-variant-numeric: tabular-nums; }
 .sub { display: grid; grid-template-columns: 22px minmax(0, 1fr) 30px 64px 30px; gap: 6px; align-items: center; padding-top: 8px; border-top: 1px solid var(--line); }
 .sub button { padding: 0; min-height: 34px; }
+.sub select { padding-inline: 5px 0; } /* room for "★ CRIT Rate" */
 .range { grid-column: 1 / -1; font-variant-numeric: tabular-nums; font-size: 14px; display: flex; justify-content: space-between; gap: 8px; min-height: 20px; }
 .range .lo, .lo { color: var(--low); } .range .hi, .hi { color: var(--high); }
 .pips { display: flex; gap: 3px; justify-content: center; }
@@ -133,6 +134,8 @@ dialog::backdrop { background: rgb(8 12 18 / .7); }
 .tile { min-height: 70px; display: flex; gap: 10px; align-items: center; text-align: left; padding: 6px; }
 .tile > span:last-child { display: grid; min-width: 0; line-height: 1.25; }
 .tile[aria-current="true"] { border-color: var(--accent); }
+.rec { color: var(--accent); font-weight: 600; }
+.trace.off { opacity: .55; }
 .tile.r5 .i-tile { box-shadow: inset 0 -2px #d9b36a; } .tile.r4 .i-tile { box-shadow: inset 0 -2px #a68be0; }
 
 @media (max-width: 1240px) {
