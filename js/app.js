@@ -76,7 +76,8 @@
     const st = l ? Object.entries(l.stats[b.lc.s - 1]).map(([s, v]) => esc(s) + " +" + (s === "Base SPD" ? v : +(v * 100).toFixed(2) + "%")).join(", ") : "";
     $("cone").innerHTML = `<h2>Light Cone</h2>
       ${l ? pick("pick-lc", "Light Cone", img("lc/" + l.id, "i-tile"), l.name, `${l.rarity}-star, ${l.path}`) : pick("pick-lc", "Light Cone", `<span class="i-tile"></span>`, "None", "Choose a Light Cone")}
-      ${l ? `<label class="field"><span>Superimposition</span><select id="lc-s">${[1, 2, 3, 4, 5].map(i => opt(i, "S" + i, i === b.lc.s)).join("")}</select></label>
+      ${l ? `<label class="field si"><span>Superimposition <b id="lc-s-val">S${b.lc.s}</b></span><input type="range" id="lc-s" min="1" max="5" step="1" value="${b.lc.s}" aria-valuetext="S${b.lc.s}">
+        <span class="si-ticks" aria-hidden="true">${[1, 2, 3, 4, 5].map(i => `<i${i === b.lc.s ? ' class="on"' : ""}>S${i}</i>`).join("")}</span></label>
       <p class="small muted">Level 80: HP ${Math.floor(l.hp)}, ATK ${Math.floor(l.atk)}, DEF ${Math.floor(l.def)}</p>
       <div class="effect"><p><b>${esc(l.skill)}:</b> ${esc(l.text[b.lc.s - 1])}</p></div>
       ${works ? `<p class="small">${st ? `<span class="muted">Included in stats:</span> ${st}.` : `<span class="muted">Nothing is always on.</span>`} <span class="muted">Add conditional parts below.</span></p>` : `<p class="small over">${esc(c.name)} follows ${esc(c.path)}, so this passive is off. Only base stats count.</p>`}` : ""}`;
@@ -228,6 +229,7 @@
     const t = ev.target;
     if (t.id === "build-name") { b.name = t.value.trim(); writeStore({ current: b }); }
     else if (t.id === "pq") drawPicker();
+    else if (t.id === "lc-s") { $("lc-s-val").textContent = "S" + t.value; t.setAttribute("aria-valuetext", "S" + t.value); } // while dragging; the rest redraws on release
     else if (t.id.startsWith("ex-v-")) { b.extra[+t.dataset.ex].v = parseFloat(t.value) || 0; quick(); }
   });
   document.addEventListener("click", ev => {

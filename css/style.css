@@ -36,6 +36,16 @@ select, input, button { font: inherit; color: var(--fg); background: var(--raise
 select, .field input { width: 100%; }
 select:hover, input:hover, button:hover:not(:disabled) { border-color: var(--muted); }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+/* Superimposition slider. Ticks are as wide as the thumb so each label sits under its stop. */
+.si > span b { color: var(--accent); }
+.field input[type="range"] { -webkit-appearance: none; appearance: none; height: 28px; min-height: 0; padding: 0; border: 0; background: transparent; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; background: var(--line); border-radius: 3px; }
+input[type="range"]::-moz-range-track { height: 6px; background: var(--line); border-radius: 3px; }
+input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -6px; border-radius: 50%; background: var(--accent); border: 0; }
+input[type="range"]::-moz-range-thumb { width: 18px; height: 18px; border-radius: 50%; background: var(--accent); border: 0; }
+.si-ticks { display: flex; justify-content: space-between; }
+.si-ticks i { width: 18px; text-align: center; font-style: normal; font-size: 12px; color: var(--muted); white-space: nowrap; display: flex; justify-content: center; }
+.si-ticks i.on { color: var(--accent); font-weight: 600; }
 button { cursor: pointer; }
 button:disabled { opacity: .35; cursor: default; }
 button.primary { background: var(--accent); border-color: var(--accent); color: #241803; font-weight: 600; }
